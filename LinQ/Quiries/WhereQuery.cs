@@ -53,8 +53,6 @@ namespace LinQ.Quiries
            ).Where(x => x.StudentId == 1);
 
 
-
-
             var data = studetnsList.Select(stu => new
             {
                 studentID = stu.StudentId,

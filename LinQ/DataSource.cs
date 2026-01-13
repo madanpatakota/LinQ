@@ -7,7 +7,7 @@ using LinQ.DataModels;
 
 namespace LinQ
 {
-    public class DataSource
+    public  class DataSource
     {
 
         public static List<Department> Departments = new List<Department>()
@@ -21,6 +21,9 @@ namespace LinQ
         public static List<Student> Students = new List<Student>()
         {
             new Student(){ StudentId=101, Name="Alice", Age=21, DepartmentId=1, City="New York"},
+            new Student(){ StudentId=110, Name="Robert", Age=21, DepartmentId=3, City="New York"},
+            new Student(){ StudentId=109, Name="Williams", Age=21, DepartmentId=3, City="New York"},
+            
             new Student(){ StudentId=102, Name="Bob"   , Age=22, DepartmentId=2, City="Los Angeles"},
             new Student(){ StudentId=103, Name="Charlie", Age=20, DepartmentId=1, City="Chicago"},
             new Student(){ StudentId=104, Name="David", Age=23, DepartmentId=3, City="Houston"},
